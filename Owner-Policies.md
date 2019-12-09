@@ -1,0 +1,1 @@
+For matters of contributor relations or managing issues, pull requests, and releases, we follow the same guidelines those of the main FakeItEasy project. Please see the "Owners" section of [that project's wiki](https://github.com/FakeItEasy/FakeItEasy/wiki) for up-to-date policies.
